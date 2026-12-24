@@ -1,0 +1,20 @@
+{
+  "name": "a_stock_mcp_server",
+  "package": "a-stock-mcp-server",
+  "version": "1.0.0",
+  "title": "مكتبة a_stock_mcp_server للغة APL",
+  "description": "مكتبة a_stock_mcp_server للغة APL. كلمات عربية للغة APL تلف حزمة a_stock_mcp_server.",
+  "entry": "a_stock_mcp_server_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "a-stock-mcp-server"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "a_stock_mcp_server"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-a_stock_mcp_server"
+}
